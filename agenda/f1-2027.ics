@@ -1,0 +1,1331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GRID//Calendario//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fórmula 1 2027 (GRID)
+NAME:Fórmula 1 2027 (GRID)
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-bahrain-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270312T113000Z
+DTEND:20270312T123000Z
+SUMMARY:1º treino livre: GP do Bahrein
+LOCATION:Bahrein
+DESCRIPTION:Etapa 1 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/bahrain
+URL:https://gridpaddock.com/temporada/2027/gp/bahrain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bahrain-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270312T153000Z
+DTEND:20270312T163000Z
+SUMMARY:Classificação da sprint: GP do Bahrein
+LOCATION:Bahrein
+DESCRIPTION:Etapa 1 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/bahrain
+URL:https://gridpaddock.com/temporada/2027/gp/bahrain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bahrain-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270313T120000Z
+DTEND:20270313T130000Z
+SUMMARY:Sprint: GP do Bahrein
+LOCATION:Bahrein
+DESCRIPTION:Etapa 1 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/bahrain
+URL:https://gridpaddock.com/temporada/2027/gp/bahrain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bahrain-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270313T160000Z
+DTEND:20270313T170000Z
+SUMMARY:Classificação: GP do Bahrein
+LOCATION:Bahrein
+DESCRIPTION:Etapa 1 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/bahrain
+URL:https://gridpaddock.com/temporada/2027/gp/bahrain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bahrain-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270314T150000Z
+DTEND:20270314T170000Z
+SUMMARY:Corrida: GP do Bahrein
+LOCATION:Bahrein
+DESCRIPTION:Etapa 1 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/bahrain
+URL:https://gridpaddock.com/temporada/2027/gp/bahrain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-saudi-arabia-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270319T133000Z
+DTEND:20270319T143000Z
+SUMMARY:1º treino livre: GP da Arábia Saudita
+LOCATION:Jidá
+DESCRIPTION:Etapa 2 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/saudi-arabia
+URL:https://gridpaddock.com/temporada/2027/gp/saudi-arabia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-saudi-arabia-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270319T170000Z
+DTEND:20270319T180000Z
+SUMMARY:2º treino livre: GP da Arábia Saudita
+LOCATION:Jidá
+DESCRIPTION:Etapa 2 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/saudi-arabia
+URL:https://gridpaddock.com/temporada/2027/gp/saudi-arabia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-saudi-arabia-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270320T133000Z
+DTEND:20270320T143000Z
+SUMMARY:3º treino livre: GP da Arábia Saudita
+LOCATION:Jidá
+DESCRIPTION:Etapa 2 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/saudi-arabia
+URL:https://gridpaddock.com/temporada/2027/gp/saudi-arabia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-saudi-arabia-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270320T170000Z
+DTEND:20270320T180000Z
+SUMMARY:Classificação: GP da Arábia Saudita
+LOCATION:Jidá
+DESCRIPTION:Etapa 2 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/saudi-arabia
+URL:https://gridpaddock.com/temporada/2027/gp/saudi-arabia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-saudi-arabia-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270321T180000Z
+DTEND:20270321T200000Z
+SUMMARY:Corrida: GP da Arábia Saudita
+LOCATION:Jidá
+DESCRIPTION:Etapa 2 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/saudi-arabia
+URL:https://gridpaddock.com/temporada/2027/gp/saudi-arabia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-australia-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270402T013000Z
+DTEND:20270402T023000Z
+SUMMARY:1º treino livre: GP da Austrália
+LOCATION:Albert Park
+DESCRIPTION:Etapa 3 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/australia
+URL:https://gridpaddock.com/temporada/2027/gp/australia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-australia-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270402T053000Z
+DTEND:20270402T063000Z
+SUMMARY:Classificação da sprint: GP da Austrália
+LOCATION:Albert Park
+DESCRIPTION:Etapa 3 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/australia
+URL:https://gridpaddock.com/temporada/2027/gp/australia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-australia-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270403T010000Z
+DTEND:20270403T020000Z
+SUMMARY:Sprint: GP da Austrália
+LOCATION:Albert Park
+DESCRIPTION:Etapa 3 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/australia
+URL:https://gridpaddock.com/temporada/2027/gp/australia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-australia-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270403T050000Z
+DTEND:20270403T060000Z
+SUMMARY:Classificação: GP da Austrália
+LOCATION:Albert Park
+DESCRIPTION:Etapa 3 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/australia
+URL:https://gridpaddock.com/temporada/2027/gp/australia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-australia-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270404T050000Z
+DTEND:20270404T070000Z
+SUMMARY:Corrida: GP da Austrália
+LOCATION:Albert Park
+DESCRIPTION:Etapa 3 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/australia
+URL:https://gridpaddock.com/temporada/2027/gp/australia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-japan-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270409T023000Z
+DTEND:20270409T033000Z
+SUMMARY:1º treino livre: GP do Japão
+LOCATION:Suzuka
+DESCRIPTION:Etapa 4 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/japan
+URL:https://gridpaddock.com/temporada/2027/gp/japan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-japan-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270409T063000Z
+DTEND:20270409T073000Z
+SUMMARY:Classificação da sprint: GP do Japão
+LOCATION:Suzuka
+DESCRIPTION:Etapa 4 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/japan
+URL:https://gridpaddock.com/temporada/2027/gp/japan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-japan-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270410T020000Z
+DTEND:20270410T030000Z
+SUMMARY:Sprint: GP do Japão
+LOCATION:Suzuka
+DESCRIPTION:Etapa 4 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/japan
+URL:https://gridpaddock.com/temporada/2027/gp/japan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-japan-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270410T060000Z
+DTEND:20270410T070000Z
+SUMMARY:Classificação: GP do Japão
+LOCATION:Suzuka
+DESCRIPTION:Etapa 4 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/japan
+URL:https://gridpaddock.com/temporada/2027/gp/japan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-japan-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270411T060000Z
+DTEND:20270411T080000Z
+SUMMARY:Corrida: GP do Japão
+LOCATION:Suzuka
+DESCRIPTION:Etapa 4 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/japan
+URL:https://gridpaddock.com/temporada/2027/gp/japan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-china-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270416T053000Z
+DTEND:20270416T063000Z
+SUMMARY:1º treino livre: GP da China
+LOCATION:Xangai
+DESCRIPTION:Etapa 5 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/china
+URL:https://gridpaddock.com/temporada/2027/gp/china
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-china-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270416T090000Z
+DTEND:20270416T100000Z
+SUMMARY:2º treino livre: GP da China
+LOCATION:Xangai
+DESCRIPTION:Etapa 5 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/china
+URL:https://gridpaddock.com/temporada/2027/gp/china
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-china-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270417T043000Z
+DTEND:20270417T053000Z
+SUMMARY:3º treino livre: GP da China
+LOCATION:Xangai
+DESCRIPTION:Etapa 5 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/china
+URL:https://gridpaddock.com/temporada/2027/gp/china
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-china-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270417T080000Z
+DTEND:20270417T090000Z
+SUMMARY:Classificação: GP da China
+LOCATION:Xangai
+DESCRIPTION:Etapa 5 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/china
+URL:https://gridpaddock.com/temporada/2027/gp/china
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-china-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270418T070000Z
+DTEND:20270418T090000Z
+SUMMARY:Corrida: GP da China
+LOCATION:Xangai
+DESCRIPTION:Etapa 5 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/china
+URL:https://gridpaddock.com/temporada/2027/gp/china
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-miami-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270430T173000Z
+DTEND:20270430T183000Z
+SUMMARY:1º treino livre: GP de Miami
+LOCATION:Miami
+DESCRIPTION:Etapa 6 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/miami
+URL:https://gridpaddock.com/temporada/2027/gp/miami
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-miami-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270430T210000Z
+DTEND:20270430T220000Z
+SUMMARY:2º treino livre: GP de Miami
+LOCATION:Miami
+DESCRIPTION:Etapa 6 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/miami
+URL:https://gridpaddock.com/temporada/2027/gp/miami
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-miami-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270501T163000Z
+DTEND:20270501T173000Z
+SUMMARY:3º treino livre: GP de Miami
+LOCATION:Miami
+DESCRIPTION:Etapa 6 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/miami
+URL:https://gridpaddock.com/temporada/2027/gp/miami
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-miami-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270501T200000Z
+DTEND:20270501T210000Z
+SUMMARY:Classificação: GP de Miami
+LOCATION:Miami
+DESCRIPTION:Etapa 6 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/miami
+URL:https://gridpaddock.com/temporada/2027/gp/miami
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-miami-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270502T200000Z
+DTEND:20270502T220000Z
+SUMMARY:Corrida: GP de Miami
+LOCATION:Miami
+DESCRIPTION:Etapa 6 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/miami
+URL:https://gridpaddock.com/temporada/2027/gp/miami
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-canada-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270521T163000Z
+DTEND:20270521T173000Z
+SUMMARY:1º treino livre: GP do Canadá
+LOCATION:Gilles Villeneuve
+DESCRIPTION:Etapa 7 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/canada
+URL:https://gridpaddock.com/temporada/2027/gp/canada
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-canada-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270521T203000Z
+DTEND:20270521T213000Z
+SUMMARY:Classificação da sprint: GP do Canadá
+LOCATION:Gilles Villeneuve
+DESCRIPTION:Etapa 7 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/canada
+URL:https://gridpaddock.com/temporada/2027/gp/canada
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-canada-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270522T160000Z
+DTEND:20270522T170000Z
+SUMMARY:Sprint: GP do Canadá
+LOCATION:Gilles Villeneuve
+DESCRIPTION:Etapa 7 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/canada
+URL:https://gridpaddock.com/temporada/2027/gp/canada
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-canada-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270522T200000Z
+DTEND:20270522T210000Z
+SUMMARY:Classificação: GP do Canadá
+LOCATION:Gilles Villeneuve
+DESCRIPTION:Etapa 7 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/canada
+URL:https://gridpaddock.com/temporada/2027/gp/canada
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-canada-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270523T190000Z
+DTEND:20270523T210000Z
+SUMMARY:Corrida: GP do Canadá
+LOCATION:Gilles Villeneuve
+DESCRIPTION:Etapa 7 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/canada
+URL:https://gridpaddock.com/temporada/2027/gp/canada
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-monaco-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270604T103000Z
+DTEND:20270604T113000Z
+SUMMARY:1º treino livre: GP de Mônaco
+LOCATION:Mônaco
+DESCRIPTION:Etapa 8 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/monaco
+URL:https://gridpaddock.com/temporada/2027/gp/monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-monaco-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270604T143000Z
+DTEND:20270604T153000Z
+SUMMARY:Classificação da sprint: GP de Mônaco
+LOCATION:Mônaco
+DESCRIPTION:Etapa 8 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/monaco
+URL:https://gridpaddock.com/temporada/2027/gp/monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-monaco-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270605T100000Z
+DTEND:20270605T110000Z
+SUMMARY:Sprint: GP de Mônaco
+LOCATION:Mônaco
+DESCRIPTION:Etapa 8 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/monaco
+URL:https://gridpaddock.com/temporada/2027/gp/monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-monaco-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270605T140000Z
+DTEND:20270605T150000Z
+SUMMARY:Classificação: GP de Mônaco
+LOCATION:Mônaco
+DESCRIPTION:Etapa 8 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/monaco
+URL:https://gridpaddock.com/temporada/2027/gp/monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-monaco-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270606T130000Z
+DTEND:20270606T150000Z
+SUMMARY:Corrida: GP de Mônaco
+LOCATION:Mônaco
+DESCRIPTION:Etapa 8 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/monaco
+URL:https://gridpaddock.com/temporada/2027/gp/monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-portugal-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270618T123000Z
+DTEND:20270618T133000Z
+SUMMARY:1º treino livre: GP de Portugal
+LOCATION:Portimão
+DESCRIPTION:Etapa 9 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/portugal
+URL:https://gridpaddock.com/temporada/2027/gp/portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-portugal-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270618T160000Z
+DTEND:20270618T170000Z
+SUMMARY:2º treino livre: GP de Portugal
+LOCATION:Portimão
+DESCRIPTION:Etapa 9 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/portugal
+URL:https://gridpaddock.com/temporada/2027/gp/portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-portugal-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270619T113000Z
+DTEND:20270619T123000Z
+SUMMARY:3º treino livre: GP de Portugal
+LOCATION:Portimão
+DESCRIPTION:Etapa 9 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/portugal
+URL:https://gridpaddock.com/temporada/2027/gp/portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-portugal-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270619T150000Z
+DTEND:20270619T160000Z
+SUMMARY:Classificação: GP de Portugal
+LOCATION:Portimão
+DESCRIPTION:Etapa 9 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/portugal
+URL:https://gridpaddock.com/temporada/2027/gp/portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-portugal-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270620T140000Z
+DTEND:20270620T160000Z
+SUMMARY:Corrida: GP de Portugal
+LOCATION:Portimão
+DESCRIPTION:Etapa 9 de 24. Pista\, história e resultados: https://gridpad
+ dock.com/temporada/2027/gp/portugal
+URL:https://gridpaddock.com/temporada/2027/gp/portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-great-britain-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270702T113000Z
+DTEND:20270702T123000Z
+SUMMARY:1º treino livre: GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 10 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/great-britain
+URL:https://gridpaddock.com/temporada/2027/gp/great-britain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-great-britain-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270702T153000Z
+DTEND:20270702T163000Z
+SUMMARY:Classificação da sprint: GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 10 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/great-britain
+URL:https://gridpaddock.com/temporada/2027/gp/great-britain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-great-britain-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270703T110000Z
+DTEND:20270703T120000Z
+SUMMARY:Sprint: GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 10 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/great-britain
+URL:https://gridpaddock.com/temporada/2027/gp/great-britain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-great-britain-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270703T150000Z
+DTEND:20270703T160000Z
+SUMMARY:Classificação: GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 10 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/great-britain
+URL:https://gridpaddock.com/temporada/2027/gp/great-britain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-great-britain-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270704T140000Z
+DTEND:20270704T160000Z
+SUMMARY:Corrida: GP da Grã-Bretanha
+LOCATION:Silverstone
+DESCRIPTION:Etapa 10 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/great-britain
+URL:https://gridpaddock.com/temporada/2027/gp/great-britain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-austria-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270709T113000Z
+DTEND:20270709T123000Z
+SUMMARY:1º treino livre: GP da Áustria
+LOCATION:Red Bull Ring
+DESCRIPTION:Etapa 11 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/austria
+URL:https://gridpaddock.com/temporada/2027/gp/austria
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-austria-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270709T150000Z
+DTEND:20270709T160000Z
+SUMMARY:2º treino livre: GP da Áustria
+LOCATION:Red Bull Ring
+DESCRIPTION:Etapa 11 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/austria
+URL:https://gridpaddock.com/temporada/2027/gp/austria
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-austria-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270710T103000Z
+DTEND:20270710T113000Z
+SUMMARY:3º treino livre: GP da Áustria
+LOCATION:Red Bull Ring
+DESCRIPTION:Etapa 11 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/austria
+URL:https://gridpaddock.com/temporada/2027/gp/austria
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-austria-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270710T140000Z
+DTEND:20270710T150000Z
+SUMMARY:Classificação: GP da Áustria
+LOCATION:Red Bull Ring
+DESCRIPTION:Etapa 11 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/austria
+URL:https://gridpaddock.com/temporada/2027/gp/austria
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-austria-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270711T130000Z
+DTEND:20270711T150000Z
+SUMMARY:Corrida: GP da Áustria
+LOCATION:Red Bull Ring
+DESCRIPTION:Etapa 11 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/austria
+URL:https://gridpaddock.com/temporada/2027/gp/austria
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-belgium-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270723T113000Z
+DTEND:20270723T123000Z
+SUMMARY:1º treino livre: GP da Bélgica
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Etapa 12 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/belgium
+URL:https://gridpaddock.com/temporada/2027/gp/belgium
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-belgium-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270723T150000Z
+DTEND:20270723T160000Z
+SUMMARY:2º treino livre: GP da Bélgica
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Etapa 12 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/belgium
+URL:https://gridpaddock.com/temporada/2027/gp/belgium
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-belgium-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270724T103000Z
+DTEND:20270724T113000Z
+SUMMARY:3º treino livre: GP da Bélgica
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Etapa 12 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/belgium
+URL:https://gridpaddock.com/temporada/2027/gp/belgium
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-belgium-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270724T140000Z
+DTEND:20270724T150000Z
+SUMMARY:Classificação: GP da Bélgica
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Etapa 12 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/belgium
+URL:https://gridpaddock.com/temporada/2027/gp/belgium
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-belgium-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270725T130000Z
+DTEND:20270725T150000Z
+SUMMARY:Corrida: GP da Bélgica
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Etapa 12 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/belgium
+URL:https://gridpaddock.com/temporada/2027/gp/belgium
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hungary-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270730T113000Z
+DTEND:20270730T123000Z
+SUMMARY:1º treino livre: GP da Hungria
+LOCATION:Hungaroring
+DESCRIPTION:Etapa 13 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/hungary
+URL:https://gridpaddock.com/temporada/2027/gp/hungary
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hungary-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270730T150000Z
+DTEND:20270730T160000Z
+SUMMARY:2º treino livre: GP da Hungria
+LOCATION:Hungaroring
+DESCRIPTION:Etapa 13 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/hungary
+URL:https://gridpaddock.com/temporada/2027/gp/hungary
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hungary-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270731T103000Z
+DTEND:20270731T113000Z
+SUMMARY:3º treino livre: GP da Hungria
+LOCATION:Hungaroring
+DESCRIPTION:Etapa 13 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/hungary
+URL:https://gridpaddock.com/temporada/2027/gp/hungary
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hungary-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270731T140000Z
+DTEND:20270731T150000Z
+SUMMARY:Classificação: GP da Hungria
+LOCATION:Hungaroring
+DESCRIPTION:Etapa 13 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/hungary
+URL:https://gridpaddock.com/temporada/2027/gp/hungary
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hungary-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270801T130000Z
+DTEND:20270801T150000Z
+SUMMARY:Corrida: GP da Hungria
+LOCATION:Hungaroring
+DESCRIPTION:Etapa 13 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/hungary
+URL:https://gridpaddock.com/temporada/2027/gp/hungary
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-italy-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270903T103000Z
+DTEND:20270903T113000Z
+SUMMARY:1º treino livre: GP da Itália
+LOCATION:Monza
+DESCRIPTION:Etapa 14 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/italy
+URL:https://gridpaddock.com/temporada/2027/gp/italy
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-italy-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270903T143000Z
+DTEND:20270903T153000Z
+SUMMARY:Classificação da sprint: GP da Itália
+LOCATION:Monza
+DESCRIPTION:Etapa 14 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/italy
+URL:https://gridpaddock.com/temporada/2027/gp/italy
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-italy-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270904T100000Z
+DTEND:20270904T110000Z
+SUMMARY:Sprint: GP da Itália
+LOCATION:Monza
+DESCRIPTION:Etapa 14 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/italy
+URL:https://gridpaddock.com/temporada/2027/gp/italy
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-italy-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270904T140000Z
+DTEND:20270904T150000Z
+SUMMARY:Classificação: GP da Itália
+LOCATION:Monza
+DESCRIPTION:Etapa 14 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/italy
+URL:https://gridpaddock.com/temporada/2027/gp/italy
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-italy-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270905T130000Z
+DTEND:20270905T150000Z
+SUMMARY:Corrida: GP da Itália
+LOCATION:Monza
+DESCRIPTION:Etapa 14 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/italy
+URL:https://gridpaddock.com/temporada/2027/gp/italy
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spain-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270910T113000Z
+DTEND:20270910T123000Z
+SUMMARY:1º treino livre: GP da Espanha
+LOCATION:Madring
+DESCRIPTION:Etapa 15 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/spain
+URL:https://gridpaddock.com/temporada/2027/gp/spain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spain-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270910T150000Z
+DTEND:20270910T160000Z
+SUMMARY:2º treino livre: GP da Espanha
+LOCATION:Madring
+DESCRIPTION:Etapa 15 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/spain
+URL:https://gridpaddock.com/temporada/2027/gp/spain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spain-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270911T103000Z
+DTEND:20270911T113000Z
+SUMMARY:3º treino livre: GP da Espanha
+LOCATION:Madring
+DESCRIPTION:Etapa 15 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/spain
+URL:https://gridpaddock.com/temporada/2027/gp/spain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spain-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270911T140000Z
+DTEND:20270911T150000Z
+SUMMARY:Classificação: GP da Espanha
+LOCATION:Madring
+DESCRIPTION:Etapa 15 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/spain
+URL:https://gridpaddock.com/temporada/2027/gp/spain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spain-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270912T130000Z
+DTEND:20270912T150000Z
+SUMMARY:Corrida: GP da Espanha
+LOCATION:Madring
+DESCRIPTION:Etapa 15 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/spain
+URL:https://gridpaddock.com/temporada/2027/gp/spain
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-azerbaijan-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270924T083000Z
+DTEND:20270924T093000Z
+SUMMARY:1º treino livre: GP do Azerbaijão
+LOCATION:Baku
+DESCRIPTION:Etapa 16 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/azerbaijan
+URL:https://gridpaddock.com/temporada/2027/gp/azerbaijan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-azerbaijan-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270924T120000Z
+DTEND:20270924T130000Z
+SUMMARY:2º treino livre: GP do Azerbaijão
+LOCATION:Baku
+DESCRIPTION:Etapa 16 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/azerbaijan
+URL:https://gridpaddock.com/temporada/2027/gp/azerbaijan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-azerbaijan-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270925T083000Z
+DTEND:20270925T093000Z
+SUMMARY:3º treino livre: GP do Azerbaijão
+LOCATION:Baku
+DESCRIPTION:Etapa 16 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/azerbaijan
+URL:https://gridpaddock.com/temporada/2027/gp/azerbaijan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-azerbaijan-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270925T120000Z
+DTEND:20270925T130000Z
+SUMMARY:Classificação: GP do Azerbaijão
+LOCATION:Baku
+DESCRIPTION:Etapa 16 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/azerbaijan
+URL:https://gridpaddock.com/temporada/2027/gp/azerbaijan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-azerbaijan-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20270926T110000Z
+DTEND:20270926T130000Z
+SUMMARY:Corrida: GP do Azerbaijão
+LOCATION:Baku
+DESCRIPTION:Etapa 16 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/azerbaijan
+URL:https://gridpaddock.com/temporada/2027/gp/azerbaijan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-turkey-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271001T103000Z
+DTEND:20271001T113000Z
+SUMMARY:1º treino livre: GP da Turquia
+LOCATION:İstanbul Park
+DESCRIPTION:Etapa 17 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/turkey
+URL:https://gridpaddock.com/temporada/2027/gp/turkey
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-turkey-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271001T140000Z
+DTEND:20271001T150000Z
+SUMMARY:2º treino livre: GP da Turquia
+LOCATION:İstanbul Park
+DESCRIPTION:Etapa 17 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/turkey
+URL:https://gridpaddock.com/temporada/2027/gp/turkey
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-turkey-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271002T093000Z
+DTEND:20271002T103000Z
+SUMMARY:3º treino livre: GP da Turquia
+LOCATION:İstanbul Park
+DESCRIPTION:Etapa 17 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/turkey
+URL:https://gridpaddock.com/temporada/2027/gp/turkey
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-turkey-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271002T130000Z
+DTEND:20271002T140000Z
+SUMMARY:Classificação: GP da Turquia
+LOCATION:İstanbul Park
+DESCRIPTION:Etapa 17 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/turkey
+URL:https://gridpaddock.com/temporada/2027/gp/turkey
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-turkey-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271003T120000Z
+DTEND:20271003T140000Z
+SUMMARY:Corrida: GP da Turquia
+LOCATION:İstanbul Park
+DESCRIPTION:Etapa 17 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/turkey
+URL:https://gridpaddock.com/temporada/2027/gp/turkey
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-singapore-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271008T093000Z
+DTEND:20271008T103000Z
+SUMMARY:1º treino livre: GP de Singapura
+LOCATION:Marina Bay
+DESCRIPTION:Etapa 18 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/singapore
+URL:https://gridpaddock.com/temporada/2027/gp/singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-singapore-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271008T130000Z
+DTEND:20271008T140000Z
+SUMMARY:2º treino livre: GP de Singapura
+LOCATION:Marina Bay
+DESCRIPTION:Etapa 18 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/singapore
+URL:https://gridpaddock.com/temporada/2027/gp/singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-singapore-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271009T093000Z
+DTEND:20271009T103000Z
+SUMMARY:3º treino livre: GP de Singapura
+LOCATION:Marina Bay
+DESCRIPTION:Etapa 18 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/singapore
+URL:https://gridpaddock.com/temporada/2027/gp/singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-singapore-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271009T130000Z
+DTEND:20271009T140000Z
+SUMMARY:Classificação: GP de Singapura
+LOCATION:Marina Bay
+DESCRIPTION:Etapa 18 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/singapore
+URL:https://gridpaddock.com/temporada/2027/gp/singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-singapore-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271010T120000Z
+DTEND:20271010T140000Z
+SUMMARY:Corrida: GP de Singapura
+LOCATION:Marina Bay
+DESCRIPTION:Etapa 18 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/singapore
+URL:https://gridpaddock.com/temporada/2027/gp/singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-united-states-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271022T173000Z
+DTEND:20271022T183000Z
+SUMMARY:1º treino livre: GP dos Estados Unidos
+LOCATION:Circuito das Américas
+DESCRIPTION:Etapa 19 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/united-states
+URL:https://gridpaddock.com/temporada/2027/gp/united-states
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-united-states-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271022T210000Z
+DTEND:20271022T220000Z
+SUMMARY:2º treino livre: GP dos Estados Unidos
+LOCATION:Circuito das Américas
+DESCRIPTION:Etapa 19 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/united-states
+URL:https://gridpaddock.com/temporada/2027/gp/united-states
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-united-states-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271023T173000Z
+DTEND:20271023T183000Z
+SUMMARY:3º treino livre: GP dos Estados Unidos
+LOCATION:Circuito das Américas
+DESCRIPTION:Etapa 19 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/united-states
+URL:https://gridpaddock.com/temporada/2027/gp/united-states
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-united-states-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271023T210000Z
+DTEND:20271023T220000Z
+SUMMARY:Classificação: GP dos Estados Unidos
+LOCATION:Circuito das Américas
+DESCRIPTION:Etapa 19 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/united-states
+URL:https://gridpaddock.com/temporada/2027/gp/united-states
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-united-states-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271024T200000Z
+DTEND:20271024T220000Z
+SUMMARY:Corrida: GP dos Estados Unidos
+LOCATION:Circuito das Américas
+DESCRIPTION:Etapa 19 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/united-states
+URL:https://gridpaddock.com/temporada/2027/gp/united-states
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mexico-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271029T173000Z
+DTEND:20271029T183000Z
+SUMMARY:1º treino livre: GP do México
+LOCATION:Hermanos Rodríguez
+DESCRIPTION:Etapa 20 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/mexico
+URL:https://gridpaddock.com/temporada/2027/gp/mexico
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mexico-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271029T210000Z
+DTEND:20271029T220000Z
+SUMMARY:2º treino livre: GP do México
+LOCATION:Hermanos Rodríguez
+DESCRIPTION:Etapa 20 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/mexico
+URL:https://gridpaddock.com/temporada/2027/gp/mexico
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mexico-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271030T173000Z
+DTEND:20271030T183000Z
+SUMMARY:3º treino livre: GP do México
+LOCATION:Hermanos Rodríguez
+DESCRIPTION:Etapa 20 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/mexico
+URL:https://gridpaddock.com/temporada/2027/gp/mexico
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mexico-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271030T210000Z
+DTEND:20271030T220000Z
+SUMMARY:Classificação: GP do México
+LOCATION:Hermanos Rodríguez
+DESCRIPTION:Etapa 20 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/mexico
+URL:https://gridpaddock.com/temporada/2027/gp/mexico
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mexico-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271031T200000Z
+DTEND:20271031T220000Z
+SUMMARY:Corrida: GP do México
+LOCATION:Hermanos Rodríguez
+DESCRIPTION:Etapa 20 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/mexico
+URL:https://gridpaddock.com/temporada/2027/gp/mexico
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sao-paulo-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271105T143000Z
+DTEND:20271105T153000Z
+SUMMARY:1º treino livre: GP de São Paulo
+LOCATION:Interlagos
+DESCRIPTION:Etapa 21 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/sao-paulo
+URL:https://gridpaddock.com/temporada/2027/gp/sao-paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sao-paulo-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271105T183000Z
+DTEND:20271105T193000Z
+SUMMARY:Classificação da sprint: GP de São Paulo
+LOCATION:Interlagos
+DESCRIPTION:Etapa 21 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/sao-paulo
+URL:https://gridpaddock.com/temporada/2027/gp/sao-paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sao-paulo-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271106T140000Z
+DTEND:20271106T150000Z
+SUMMARY:Sprint: GP de São Paulo
+LOCATION:Interlagos
+DESCRIPTION:Etapa 21 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/sao-paulo
+URL:https://gridpaddock.com/temporada/2027/gp/sao-paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sao-paulo-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271106T180000Z
+DTEND:20271106T190000Z
+SUMMARY:Classificação: GP de São Paulo
+LOCATION:Interlagos
+DESCRIPTION:Etapa 21 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/sao-paulo
+URL:https://gridpaddock.com/temporada/2027/gp/sao-paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sao-paulo-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271107T170000Z
+DTEND:20271107T190000Z
+SUMMARY:Corrida: GP de São Paulo
+LOCATION:Interlagos
+DESCRIPTION:Etapa 21 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/sao-paulo
+URL:https://gridpaddock.com/temporada/2027/gp/sao-paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-las-vegas-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271119T003000Z
+DTEND:20271119T013000Z
+SUMMARY:1º treino livre: GP de Las Vegas
+LOCATION:Las Vegas
+DESCRIPTION:Etapa 22 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/las-vegas
+URL:https://gridpaddock.com/temporada/2027/gp/las-vegas
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-las-vegas-2-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271119T040000Z
+DTEND:20271119T050000Z
+SUMMARY:2º treino livre: GP de Las Vegas
+LOCATION:Las Vegas
+DESCRIPTION:Etapa 22 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/las-vegas
+URL:https://gridpaddock.com/temporada/2027/gp/las-vegas
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-las-vegas-3-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271120T003000Z
+DTEND:20271120T013000Z
+SUMMARY:3º treino livre: GP de Las Vegas
+LOCATION:Las Vegas
+DESCRIPTION:Etapa 22 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/las-vegas
+URL:https://gridpaddock.com/temporada/2027/gp/las-vegas
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-las-vegas-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271120T040000Z
+DTEND:20271120T050000Z
+SUMMARY:Classificação: GP de Las Vegas
+LOCATION:Las Vegas
+DESCRIPTION:Etapa 22 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/las-vegas
+URL:https://gridpaddock.com/temporada/2027/gp/las-vegas
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-las-vegas-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271121T040000Z
+DTEND:20271121T060000Z
+SUMMARY:Corrida: GP de Las Vegas
+LOCATION:Las Vegas
+DESCRIPTION:Etapa 22 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/las-vegas
+URL:https://gridpaddock.com/temporada/2027/gp/las-vegas
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-qatar-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271203T133000Z
+DTEND:20271203T143000Z
+SUMMARY:1º treino livre: GP do Catar
+LOCATION:Lusail
+DESCRIPTION:Etapa 23 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/qatar
+URL:https://gridpaddock.com/temporada/2027/gp/qatar
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-qatar-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271203T173000Z
+DTEND:20271203T183000Z
+SUMMARY:Classificação da sprint: GP do Catar
+LOCATION:Lusail
+DESCRIPTION:Etapa 23 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/qatar
+URL:https://gridpaddock.com/temporada/2027/gp/qatar
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-qatar-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271204T140000Z
+DTEND:20271204T150000Z
+SUMMARY:Sprint: GP do Catar
+LOCATION:Lusail
+DESCRIPTION:Etapa 23 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/qatar
+URL:https://gridpaddock.com/temporada/2027/gp/qatar
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-qatar-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271204T180000Z
+DTEND:20271204T190000Z
+SUMMARY:Classificação: GP do Catar
+LOCATION:Lusail
+DESCRIPTION:Etapa 23 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/qatar
+URL:https://gridpaddock.com/temporada/2027/gp/qatar
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-qatar-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271205T160000Z
+DTEND:20271205T180000Z
+SUMMARY:Corrida: GP do Catar
+LOCATION:Lusail
+DESCRIPTION:Etapa 23 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/qatar
+URL:https://gridpaddock.com/temporada/2027/gp/qatar
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-abu-dhabi-1-treino-livre@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271210T093000Z
+DTEND:20271210T103000Z
+SUMMARY:1º treino livre: GP de Abu Dhabi
+LOCATION:Yas Marina
+DESCRIPTION:Etapa 24 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/abu-dhabi
+URL:https://gridpaddock.com/temporada/2027/gp/abu-dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-abu-dhabi-classificacao-da-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271210T133000Z
+DTEND:20271210T143000Z
+SUMMARY:Classificação da sprint: GP de Abu Dhabi
+LOCATION:Yas Marina
+DESCRIPTION:Etapa 24 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/abu-dhabi
+URL:https://gridpaddock.com/temporada/2027/gp/abu-dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-abu-dhabi-sprint@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271211T100000Z
+DTEND:20271211T110000Z
+SUMMARY:Sprint: GP de Abu Dhabi
+LOCATION:Yas Marina
+DESCRIPTION:Etapa 24 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/abu-dhabi
+URL:https://gridpaddock.com/temporada/2027/gp/abu-dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-abu-dhabi-classificacao@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271211T140000Z
+DTEND:20271211T150000Z
+SUMMARY:Classificação: GP de Abu Dhabi
+LOCATION:Yas Marina
+DESCRIPTION:Etapa 24 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/abu-dhabi
+URL:https://gridpaddock.com/temporada/2027/gp/abu-dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-abu-dhabi-corrida@grid
+DTSTAMP:20261226T203634Z
+DTSTART:20271212T130000Z
+DTEND:20271212T150000Z
+SUMMARY:Corrida: GP de Abu Dhabi
+LOCATION:Yas Marina
+DESCRIPTION:Etapa 24 de 24. Pista\, história e resultados: https://gridpa
+ ddock.com/temporada/2027/gp/abu-dhabi
+URL:https://gridpaddock.com/temporada/2027/gp/abu-dhabi
+END:VEVENT
+END:VCALENDAR
